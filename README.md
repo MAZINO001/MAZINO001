@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Monir%20Marnysy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20Stack&descAlignY=58&descSize=18" alt="header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Monir%20Marnysy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" alt="header banner" />
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Building+full-stack+applications+with+the+MERN+stack;Strengthening+backend+skills+with+NestJS%2C+Laravel+%26+system+design;Learning+React+Native+and+Expo+for+mobile+development;Open+to+collaborating+on+open+source+and+SaaS+projects&font=Fira%20Code&center=true&width=650&height=45&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Typing SVG" />
 
@@ -23,10 +23,10 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/monir-marnysy/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marnissimounir05@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MAZINO-1/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-24f2a.web.app/)
+<a href="https://www.linkedin.com/in/monir-marnysy/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:marnissimounir05@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://leetcode.com/u/MAZINO-1/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://my-portfolio-24f2a.web.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -65,6 +65,13 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white)
 
+**Platform & Tooling**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![PostHog](https://img.shields.io/badge/PostHog-000000?style=for-the-badge&logo=posthog&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+
 **Tools & DevOps**
 
 ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -78,19 +85,15 @@
 
 <div align="center">
 
-<img height="165" src="https://YOUR-VERCEL-APP.vercel.app/api?username=MAZINO001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=MAZINO001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
 <img height="165" src="https://streak-stats.demolab.com/?user=MAZINO001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://YOUR-VERCEL-APP.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MAZINO001&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
 
-</div>
-
-<div align="center">
-<sub>Replace YOUR-VERCEL-APP above with your own deployment domain — see setup steps below.</sub>
 </div>
 
 <div align="center">
