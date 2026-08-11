@@ -1,26 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Monir%20Marnysy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Going%20Mobile&descAlignY=58&descSize=18" alt="header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Monir%20Marnysy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20Stack&descAlignY=58&descSize=18" alt="header banner" />
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+full-stack+apps+with+the+MERN+stack;Leveling+up+backend+skills+with+NestJS+%2C+Laravel+%26+system+design;Learning+React+Native+%2F+Expo+for+mobile;Open+to+collaborating+on+open+source+%26+SaaS+ideas&font=Fira%20Code&center=true&width=650&height=45&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Building+full-stack+applications+with+the+MERN+stack;Strengthening+backend+skills+with+NestJS%2C+Laravel+%26+system+design;Learning+React+Native+and+Expo+for+mobile+development;Open+to+collaborating+on+open+source+and+SaaS+projects&font=Fira%20Code&center=true&width=650&height=45&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 💼 Full-stack developer working mainly with the **MERN stack**, currently building a web app for sharing tools within local communities
-- 📱 Currently expanding into **mobile development** with React Native / Expo
-- 🛠️ Sharpening backend skills with **NestJS** and advanced **system design**
-- 📚 Learning **Docker**, **PostgreSQL**, and **TypeScript** to round out my full-stack toolkit
-- 🤝 Open to collaborating on open source projects and SaaS ideas
-- 💬 Happy to talk about JavaScript, React, or turning a project idea into a real MVP
-- 🤓 Fun fact: I started out building small websites for local businesses just for fun — it turned into paid work
+- Full-stack developer working primarily with the **MERN stack**, currently building a web application for sharing tools within local communities
+- Expanding into **mobile development** with React Native and Expo
+- Strengthening backend skills with **NestJS**, **Laravel**, and advanced **system design**
+- Learning **Docker**, **PostgreSQL**, and **TypeScript** to round out my full-stack toolkit
+- Open to collaborating on open source projects and SaaS ideas
+- Happy to discuss JavaScript, React, or turning a project idea into a working MVP
 
 ---
 
-### 🔗 Connect With Me
+### Connect With Me
 
 <div align="center">
 
@@ -33,7 +32,7 @@
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
 **Languages**
 
@@ -75,14 +74,14 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MAZINO001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://YOUR-VERCEL-APP.vercel.app/api?username=MAZINO001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
 <img height="165" src="https://streak-stats.demolab.com/?user=MAZINO001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="https://YOUR-VERCEL-APP.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 <br/>
 
@@ -91,7 +90,7 @@
 </div>
 
 <div align="center">
-<sub>⚠️ If a card above shows a loading/error icon instead of your stats, it's almost always temporary rate-limiting on the free host — refreshing the page or waiting a minute usually fixes it. See troubleshooting below.</sub>
+<sub>Replace YOUR-VERCEL-APP above with your own deployment domain — see setup steps below.</sub>
 </div>
 
 <div align="center">
