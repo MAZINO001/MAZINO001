@@ -1,162 +1,81 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Monir%20Marnysy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Mobile&descAlignY=60&descSize=18&descColor=58A6FF" alt="Monir Marnysy, Full-Stack Developer banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:16324F,100:58A6FF&height=250&section=header&text=Monir%20Marnysy&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Mobile&descSize=18&descAlignY=58" alt="Monir Marnysy, Full-Stack Developer banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+full-stack+apps+with+the+MERN+stack;Going+deeper+on+NestJS%2C+Laravel+%26+system+design;Learning+React+Native+%26+Expo;Open+to+open+source+%26+SaaS+collaboration&font=Fira%20Code&center=true&width=650&height=45&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Animated tagline: building full-stack apps, learning React Native and Expo, open to collaboration" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Building+full-stack+apps+with+the+MERN+stack;Going+deeper+on+NestJS%2C+Laravel+%26+system+design;Learning+React+Native+%26+Expo;Open+to+open+source+%26+SaaS+collaboration" alt="Animated tagline: building with MERN, learning React Native and Expo, open to collaboration" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/monir-marnysy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-<a href="mailto:marnissimounir05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Send an email" /></a>
-<a href="https://leetcode.com/u/MAZINO-1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
-<a href="https://my-portfolio-24f2a.web.app/"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
+<a href="https://www.linkedin.com/in/monir-marnysy/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn profile" /></a>
+<a href="mailto:marnissimounir05@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Send an email" /></a>
+<a href="https://leetcode.com/u/MAZINO-1/"><img src="https://img.shields.io/badge/LeetCode-21262D?style=flat-square&logo=leetcode&logoColor=58A6FF" alt="LeetCode profile" /></a>
+<a href="https://my-portfolio-24f2a.web.app/"><img src="https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Portfolio website" /></a>
 <img src="https://komarev.com/ghpvc/?username=MAZINO001&color=58a6ff&style=flat-square&label=Profile+Views" alt="Profile view counter" />
 
-</div>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+about" alt="About section title" />
 
 <br/>
 
-## About
+I turn ideas into working products, mainly with the <b>MERN stack</b>.
 
-<table>
-  <tr>
-    <td>
-      <br/>
-      I'm a full-stack developer who turns ideas into working products, mainly with the <b>MERN stack</b>.
-      <br/><br/>
-      I'm currently building a web platform for sharing tools within local communities,
-      while expanding into mobile development and stronger backend architecture.
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=300&height=45&lines=%2F%2F+working+on" alt="Currently working on section title" />
 
 <br/>
 
-## Currently Working On
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=2200&pause=400&color=58A6FF&background=161B22&center=true&vCenter=true&multiline=true&repeat=false&width=560&height=200&lines=%3E+building%3A+tool+sharing+for+local+communities;%3E+exploring%3A+React+Native+%2B+Expo;%3E+deepening%3A+NestJS%2C+Laravel%2C+system+design;%3E+learning%3A+Docker%2C+PostgreSQL%2C+TypeScript;%3E+open+to%3A+open+source+%26+SaaS;%3E+ask+me%3A+JavaScript%2C+React%2C+shipping+an+MVP" alt="Terminal-style list: building a tool sharing platform, exploring React Native and Expo, deepening NestJS, Laravel and system design, learning Docker, PostgreSQL and TypeScript, open to open source and SaaS" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Building</b>
-      <br/><br/>
-      A web platform for sharing tools within local communities.
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Learning</b>
-      <br/><br/>
-      React Native, Expo, NestJS, Laravel, system design, Docker, PostgreSQL, TypeScript.
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Open to</b>
-      <br/><br/>
-      Open source collaboration and SaaS projects.
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Ask me about</b>
-      <br/><br/>
-      JavaScript, React, or shipping an MVP.
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+stack" alt="Tech stack section title" />
 
 <br/>
 
-## Tech Stack
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />
+<img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" title="HTML" />
+<img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" title="CSS" />
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" title="React" />
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React Native" title="React Native" />
+<img src="https://skillicons.dev/icons?i=expo&theme=dark" width="48" height="48" alt="Expo" title="Expo" />
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" title="Node.js" />
+<img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="Express" title="Express" />
+<img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="48" height="48" alt="NestJS" title="NestJS" />
+<img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="48" height="48" alt="Laravel" title="Laravel" />
+<img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP" title="PHP" />
+<img src="https://skillicons.dev/icons?i=bun&theme=dark" width="48" height="48" alt="Bun" title="Bun" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB" title="MongoDB" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="48" height="48" alt="Prisma" title="Prisma" />
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" title="Docker" />
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git" />
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" title="GitHub" />
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" title="Postman" />
+<img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="Vercel" title="Vercel" />
 
-<div align="center">
+<br/><br/>
 
-<table>
-  <tr>
-    <td align="center" width="140"><b>Languages</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript" />
-      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript" />
-      <img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML" title="HTML" />
-      <img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS" title="CSS" />
-      <img src="https://skillicons.dev/icons?i=php&theme=dark" width="44" height="44" alt="PHP" title="PHP" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><b>Frontend &amp; Mobile</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" title="React" />
-      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React Native" title="React Native" />
-      <img src="https://skillicons.dev/icons?i=expo&theme=dark" width="44" height="44" alt="Expo" title="Expo" />
-      <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="44" height="44" alt="Next.js" title="Next.js" />
-      <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><b>Backend</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" title="Node.js" />
-      <img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="Express" title="Express" />
-      <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="44" height="44" alt="NestJS" title="NestJS" />
-      <img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="44" height="44" alt="Laravel" title="Laravel" />
-      <img src="https://skillicons.dev/icons?i=bun&theme=dark" width="44" height="44" alt="Bun" title="Bun" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><b>Databases</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" height="44" alt="MongoDB" title="MongoDB" />
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL" title="MySQL" />
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" />
-      <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="44" height="44" alt="Prisma" title="Prisma" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><b>Tools</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" title="Docker" />
-      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" title="Git" />
-      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" title="GitHub" />
-      <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" height="44" alt="Postman" title="Postman" />
-      <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" title="Vercel" />
-    </td>
-  </tr>
-</table>
-
-</div>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=300&height=45&lines=%2F%2F+projects" alt="Featured projects section title" />
 
 <br/>
 
-## Featured Projects
-
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>Tool Sharing Platform</h3>
       <p>Web app that lets neighbors lend and borrow tools locally.</p>
       <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
       <a href="#">Repo</a> · <a href="#">Live Demo</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>Project Name</h3>
-      <p>One-line description of what it does and why it matters.</p>
-      <p><code>Tech</code> <code>Tech</code> <code>Tech</code></p>
-      <a href="#">Repo</a> · <a href="#">Live Demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Project Name</h3>
-      <p>One-line description of what it does and why it matters.</p>
-      <p><code>Tech</code> <code>Tech</code> <code>Tech</code></p>
-      <a href="#">Repo</a> · <a href="#">Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>Project Name</h3>
       <p>One-line description of what it does and why it matters.</p>
       <p><code>Tech</code> <code>Tech</code> <code>Tech</code></p>
@@ -167,37 +86,37 @@
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=MAZINO001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&title_color=58A6FF&icon_color=58A6FF" alt="MAZINO001 GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=MAZINO001&theme=tokyonight&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="MAZINO001 GitHub contribution streak" />
-
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=58A6FF" alt="MAZINO001 top languages" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+stats" alt="GitHub stats section title" />
 
 <br/>
 
-## Contact
-
-<div align="center">
-
-Got a project idea, want to collaborate, or just talk code?
-<br/>
-Reach me on [LinkedIn](https://www.linkedin.com/in/monir-marnysy/) or at **marnissimounir05@gmail.com**.
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=MAZINO001&show_icons=true&count_private=true&rank_icon=github&bg_color=0D1117&border_color=30363D&border_radius=12&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="MAZINO001 GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MAZINO001&layout=compact&langs_count=8&bg_color=0D1117&border_color=30363D&border_radius=12&title_color=58A6FF&text_color=C9D1D9" alt="MAZINO001 top languages" />
 
 <br/>
 
-<a href="mailto:marnissimounir05@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Get in touch by email" /></a>
-
-</div>
+<img height="170" src="https://streak-stats.demolab.com/?user=MAZINO001&background=0D1117&border=30363D&border_radius=12&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="MAZINO001 GitHub contribution streak" />
 
 <br/>
 
-<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MAZINO001&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true&custom_title=Contribution%20Activity&title_color=58A6FF&radius=12&height=300" alt="MAZINO001 animated contribution activity graph" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" alt="Footer gradient wave" width="100%" />
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=280&height=45&lines=%2F%2F+contact" alt="Contact section title" />
+
+<br/>
+
+Got a project idea or want to collaborate?
+<br/>
+Reach me on <a href="https://www.linkedin.com/in/monir-marnysy/">LinkedIn</a> or at <b>marnissimounir05@gmail.com</b>
+
+<br/><br/>
+
+<a href="mailto:marnissimounir05@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Say hello by email" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,45:16324F,100:0D1117&height=130&section=footer&text=Thanks%20for%20stopping%20by&fontSize=20&fontColor=ffffff&animation=twinkling&fontAlignY=68" alt="Footer wave: thanks for stopping by" width="100%" />
 
 </div>
