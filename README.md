@@ -14,23 +14,43 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+about" alt="About section title" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=ABOUT+ME" alt="About me" />
 
 <br/>
 
-I turn ideas into working products, mainly with the <b>MERN stack</b>.
+<b>I turn ideas into working products.</b>
+<br/>
+Mostly with the MERN stack, now stretching into mobile and stronger backends.
 
-<br/><br/>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=300&height=45&lines=%2F%2F+working+on" alt="Currently working on section title" />
+```js
+const monir = {
+  role: "Full-Stack Developer",
+  stack: ["MongoDB", "Express", "React", "Node.js"],
+  exploring: ["React Native", "Expo"],
+  goal: "turn ideas into shipped MVPs",
+  openTo: ["open source", "SaaS collaboration"],
+  askMeAbout: ["JavaScript", "React", "shipping an MVP"],
+};
+```
+
+<div align="center">
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=2200&pause=400&color=58A6FF&background=161B22&center=true&vCenter=true&multiline=true&repeat=false&width=560&height=200&lines=%3E+building%3A+tool+sharing+for+local+communities;%3E+exploring%3A+React+Native+%2B+Expo;%3E+deepening%3A+NestJS%2C+Laravel%2C+system+design;%3E+learning%3A+Docker%2C+PostgreSQL%2C+TypeScript;%3E+open+to%3A+open+source+%26+SaaS;%3E+ask+me%3A+JavaScript%2C+React%2C+shipping+an+MVP" alt="Terminal-style list: building a tool sharing platform, exploring React Native and Expo, deepening NestJS, Laravel and system design, learning Docker, PostgreSQL and TypeScript, open to open source and SaaS" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=WORKING+ON" alt="Working on" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=2200&pause=400&color=58A6FF&background=161B22&center=true&vCenter=true&multiline=true&repeat=false&width=560&height=175&lines=%3E+working+on%3A+various+projects;%3E+exploring%3A+React+Native+%2B+Expo;%3E+deepening%3A+NestJS%2C+Laravel%2C+system+design;%3E+learning%3A+Docker%2C+PostgreSQL%2C+TypeScript;%3E+goal%3A+ship+more+MVPs" alt="Terminal-style list: working on various projects, exploring React Native and Expo, deepening NestJS, Laravel and system design, learning Docker, PostgreSQL and TypeScript, goal is to ship more MVPs" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+stack" alt="Tech stack section title" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=TOOLBOX" alt="Toolbox" />
 
 <br/>
 
@@ -63,7 +83,8 @@ I turn ideas into working products, mainly with the <b>MERN stack</b>.
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=300&height=45&lines=%2F%2F+projects" alt="Featured projects section title" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=PROJECTS" alt="Projects" />
 
 <br/>
 
@@ -86,7 +107,8 @@ I turn ideas into working products, mainly with the <b>MERN stack</b>.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=260&height=45&lines=%2F%2F+stats" alt="GitHub stats section title" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=GITHUB+STATS" alt="GitHub stats" />
 
 <br/>
 
@@ -97,13 +119,18 @@ I turn ideas into working products, mainly with the <b>MERN stack</b>.
 
 <img height="170" src="https://streak-stats.demolab.com/?user=MAZINO001&background=0D1117&border=30363D&border_radius=12&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="MAZINO001 GitHub contribution streak" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MAZINO001&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true&custom_title=Contribution%20Activity&title_color=58A6FF&radius=12&height=300" alt="MAZINO001 animated contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MAZINO001/MAZINO001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MAZINO001/MAZINO001/output/github-snake.svg" />
+  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/MAZINO001/MAZINO001/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=1500&color=58A6FF&center=true&vCenter=true&repeat=false&width=280&height=45&lines=%2F%2F+contact" alt="Contact section title" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2" alt="Section divider" width="100%" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&letterSpacing=6px&duration=1800&color=58A6FF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=LET%27S+CONNECT" alt="Let's connect" />
 
 <br/>
 
